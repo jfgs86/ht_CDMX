@@ -1,0 +1,46 @@
+# ---------------------------
+# Entornos virtuales
+# ---------------------------
+venv/
+.env
+*.env
+
+# ---------------------------
+# Archivos compilados de Python
+# ---------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---------------------------
+# Archivos de build y distribución
+# ---------------------------
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# ---------------------------
+# Archivos de configuración de IDEs
+# ---------------------------
+.vscode/
+.idea/
+*.iml
+
+# ---------------------------
+# Archivos de Jupyter
+# ---------------------------
+.ipynb_checkpoints/
+
+# ---------------------------
+# Archivos de sistema
+# ---------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------
+# Logs y temporales
+# ---------------------------
+*.log
+*.tmp
